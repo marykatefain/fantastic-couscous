@@ -5,8 +5,8 @@ const Index = () => {
   const [message, setMessage] = useState('');
 
   useSeoMeta({
-    title: 'Hi Clicker - Pink Edition',
-    description: 'A simple pink-themed landing page with a button that says hi.',
+    title: 'Hi Clicker - Green Edition',
+    description: 'A simple green-themed landing page with a button that says hi.',
   });
 
   const handleClick = () => {
@@ -14,7 +14,7 @@ const Index = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-pink-50 to-rose-100 dark:from-pink-950 dark:to-rose-900">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-green-50 to-emerald-100 dark:from-green-950 dark:to-emerald-900">
       <div className="text-center space-y-8">
         <h1 className="text-6xl font-bold text-gray-900 dark:text-gray-100 mb-4">
           Welcome to Hi Clicker
@@ -25,7 +25,7 @@ const Index = () => {
 
         <button
           onClick={handleClick}
-          className="bg-pink-500 hover:bg-pink-600 text-white font-bold py-4 px-8 rounded-full text-xl transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl"
+          className="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full text-xl transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl"
         >
           Say Hi
         </button>
@@ -37,7 +37,7 @@ const Index = () => {
         )}
 
         <div className="mt-12 text-sm text-gray-500 dark:text-gray-400">
-          <p>Vibed with <a href="https://soapbox.pub/mkstack" target="_blank" rel="noopener noreferrer" className="text-pink-500 hover:text-pink-600 underline">MKStack</a></p>
+          <p>Vibed with <a href="https://soapbox.pub/mkstack" target="_blank" rel="noopener noreferrer" className="text-green-500 hover:text-green-600 underline">MKStack</a></p>
         </div>
       </div>
     </div>
